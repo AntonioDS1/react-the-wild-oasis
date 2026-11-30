@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    // JavaScript moderno, come lo usano Vite / Next / CRA
+    "target": "ES2022",
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+    // JSX di React 17+ (senza "import React" in ogni file)
+    "jsx": "react-jsx",
+
+    // Permette import di file .json e interop con pacchetti CommonJS
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+
+    // Metti true se vuoi anche il controllo dei tipi nei file .js
+    "checkJs": false
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "build", ".next"]
+}

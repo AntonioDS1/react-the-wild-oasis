@@ -1,10 +1,84 @@
 <!doctype html>
-<html lang="en">
+<html lang="it">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Wild Oasis</title>
+    <title>The Wild Oasis – Hotel Management Dashboard</title>
+
+    <!-- Meta Description -->
+    <meta
+      name="description"
+      content="The Wild Oasis è la dashboard gestionale di un hotel di cabine di lusso: prenotazioni, cabine, check-in/check-out e statistiche, costruita con React, React Query, React Router e Supabase."
+    />
+    <meta name="author" content="Antonio De Siena" />
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://react-the-wild-oasis-eight.vercel.app/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://react-the-wild-oasis-eight.vercel.app/" />
+    <meta property="og:title" content="The Wild Oasis – Hotel Management Dashboard" />
+    <meta
+      property="og:description"
+      content="Gestisci prenotazioni, cabine, check-in e check-out di un hotel con una dashboard React collegata a Supabase."
+    />
+    <meta
+      property="og:image"
+      content="https://react-the-wild-oasis-eight.vercel.app/img/OG-Image.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1917" />
+    <meta property="og:image:height" content="955" />
+    <meta property="og:image:alt" content="Schermata della dashboard di The Wild Oasis" />
+    <meta property="og:site_name" content="The Wild Oasis" />
+    <meta property="og:locale" content="it_IT" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://react-the-wild-oasis-eight.vercel.app/" />
+    <meta name="twitter:title" content="The Wild Oasis – Hotel Management Dashboard" />
+    <meta
+      name="twitter:description"
+      content="Dashboard React per la gestione di un hotel: prenotazioni, cabine, check-in/out e statistiche con Supabase."
+    />
+    <meta
+      name="twitter:image"
+      content="https://react-the-wild-oasis-eight.vercel.app/img/OG-Image.png"
+    />
+    <meta name="twitter:image:alt" content="Schermata della dashboard di The Wild Oasis" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+
+    <meta name="theme-color" content="#4f46e5" />
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "The Wild Oasis",
+        "url": "https://react-the-wild-oasis-eight.vercel.app/",
+        "description": "Dashboard gestionale per un hotel di cabine di lusso: prenotazioni, cabine, check-in/check-out, statistiche e utenti.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "it",
+        "image": "https://react-the-wild-oasis-eight.vercel.app/img/OG-Image.png",
+        "author": {
+          "@type": "Person",
+          "name": "Antonio De Siena",
+          "url": "https://github.com/AntonioDS1"
+        },
+        "sameAs": [
+          "https://the-wild-oasis-antoniods1.netlify.app/",
+          "https://github.com/AntonioDS1/react-the-wild-oasis"
+        ]
+      }
+    </script>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,7 +89,6 @@
       href="https://fonts.googleapis.com/css2?family=Sono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" href="favicon.png" />
   </head>
   <body>
     <div id="root"></div>
